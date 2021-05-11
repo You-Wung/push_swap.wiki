@@ -4,6 +4,8 @@ reference : https://medium.com/@jamierobertdawson/push-swap-the-least-amount-of-
 
 https://velog.io/@naranghae/pushswap-%EA%B3%BC%EC%A0%9C-%EB%82%B4%EC%9A%A9-%EC%A0%95%EB%A6%AC-1#checker-program
 
+너로 정했다 :  https://github.com/GyeongahNa/push_swap/tree/master/src_checker
+
 ---
 
 Goal
