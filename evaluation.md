@@ -23,4 +23,4 @@ a_to_b - 3 정렬
 a_to_b - 2정렬
 그 후 - 1 정렬
 
-https://www.notion.so/Push_swap-c8027851b4594de0927216ac2ede1aaa
+https://www.notion.so/push_swap-c15e62229b9541d78fadec4d6aae8b50
